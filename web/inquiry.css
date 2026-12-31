@@ -1,0 +1,20 @@
+.pmi-query{display:grid;grid-template-columns:minmax(0,1fr) 198px auto;gap:10px}
+.pmi-guide{display:flex;gap:18px;align-items:center;color:var(--soft);font-size:13px;margin:12px 0 22px}
+.pmi-guide .tick,.pmi-list .tick{margin:0;color:var(--green)}
+.pmi-list{border-block:1px solid var(--border);margin-top:10px;max-height:34vh;overflow:auto;scrollbar-width:thin}
+.pmi-list section{padding:11px 13px;border-left:3px solid transparent}
+.pmi-list section+section,.pmi-finding+.pmi-finding{border-top:1px solid var(--border)}
+.pmi-list .chosen{background:#f1f7f3;border-left-color:#68a193}
+.pmi-list .link{flex-shrink:0;font-size:13px;margin-left:16px}
+.pmi-list .split+div{white-space:pre-wrap;line-height:1.75;margin:5px 0 0 23px}
+.pmi-consent{color:var(--soft);font-size:13px;line-height:1.8;margin-top:17px}
+.pmi-consent strong,.pmi-consent .tick{color:var(--green)}
+.pmi-consent .tick{font-size:14px;margin:9px 0 0}
+.pmi-answer{margin:17px 0 0}
+.pmi-answer h3{padding-bottom:10px;border-bottom:1px solid var(--border)}
+.pmi-finding{padding:14px 0;font-size:15px;line-height:1.85}
+.pmi-finding p{margin:3px 0 10px}
+.pmi-finding button{display:block;text-align:left;color:var(--green);font-size:13px;border-left:3px solid #a5c9ba;padding:6px 10px;background:#edf5f1;margin-top:6px;width:100%}
+.pmi-finding button:hover{background:var(--mint)}
+.pmi-finding button span{font-size:14px;color:var(--text);margin-right:7px}
+.pmi-finding button svg,.pmi-list .link svg{vertical-align:-2px}

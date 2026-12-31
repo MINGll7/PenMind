@@ -1,0 +1,16 @@
+.trash-row>svg,.trash-warning>svg{flex:none;color:var(--green)}
+.trash-row>div{flex:1;min-width:0}
+.trash-row .hint{margin-top:3px;font-size:12px}
+.trash-row button{flex:none}
+.trash-row .btn{padding:5px 10px;font-size:13px}
+.trash-remove,.btn.trash-clear{color:var(--warm);font-size:13px}
+.trash-remove{padding:7px}
+.trash-remove:hover{text-decoration:underline}
+.btn.trash-clear{border-color:#e2caba}
+.btn.trash-clear:hover:not(:disabled){background:#fff2e8}
+.trash-warning{display:flex;align-items:flex-start;gap:10px;color:#94381b;font-size:15px}
+.trash-warning>svg{margin-top:3px;color:inherit}
+.btn.trash-confirm{color:#fff;background:#a33a20;border-color:#a33a20}
+.btn.trash-confirm:hover:not(:disabled){background:#842f1a}
+.trash-empty{display:grid;justify-items:center;gap:9px;padding:40px 0;color:var(--soft)}
+.trash-empty b{font-size:16px;color:var(--green)}

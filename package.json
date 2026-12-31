@@ -1,0 +1,10 @@
+{
+  "name": "penmind", "private": true, "version": "0.1.0", "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "check": "tsc --noEmit",
+    "package:win": "npm run build && python -X utf8 scripts/package_windows.py"
+  },
+  "dependencies":{"lucide-react":"^0.545.0","react":"^19.2.0","react-dom":"^19.2.0","react-markdown":"^10.1.0","remark-gfm":"^4.0.1"},
+  "devDependencies":{"@types/react":"^19.2.0","@types/react-dom":"^19.2.0","typescript":"^5.9.3","vite":"^7.2.0"}
+}

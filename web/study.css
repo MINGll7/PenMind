@@ -1,0 +1,21 @@
+.study textarea{resize:vertical;line-height:1.7}
+.study summary{cursor:pointer;color:var(--green);font-size:13px}
+.study details{margin:10px 0 14px}
+.study .study-origin{max-height:20vh;overflow:auto;background:#eff4ef;padding:10px 14px;border-radius:5px}
+.study-source{font-size:13px;color:var(--teal);text-align:left;overflow-wrap:anywhere}
+.study-source:hover{text-decoration:underline;text-underline-offset:3px}
+.study-source svg,.study .link svg{vertical-align:middle}
+.study-question{padding:20px 0}
+.study-question .pmr-md{font-weight:600;font-size:19px;color:#173e39}
+.study-answer{border-left:3px solid #558b7b;background:var(--pale);padding:12px 18px;margin-bottom:12px}
+.study-grades{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.study-grades button{flex-direction:column;gap:1px;padding:10px;font-weight:bold}
+.study-grades button:first-child{color:var(--warm);border-color:#dcb5a8}
+.study-grades small{font-size:12px;font-weight:400;color:var(--soft)}
+.study-empty{text-align:center;padding:40px 0}
+.study input[type=search]{width:100%}
+.study-row{padding:16px 0;border-bottom:1px solid var(--border)}
+.study-row:last-child{border-bottom:0;padding-bottom:2px}
+.study-title{font-size:16px;font-weight:600;margin:4px 0;white-space:pre-line}
+.study-row .cmds{gap:20px}
+.study-row .cmds button{font-size:13px}

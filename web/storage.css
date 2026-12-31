@@ -1,0 +1,20 @@
+.storage-panel section+section{border-top:1px solid var(--border);margin-top:18px;padding-top:16px}
+.storage-panel h3,.storage-point .danger{display:flex;align-items:center;gap:8px}
+.storage-panel small{font-size:13px;color:var(--soft);font-weight:400;font-variant-numeric:tabular-nums}
+.storage-panel .hint{margin:7px 0}
+.storage-panel summary{color:var(--green);cursor:pointer}
+.storage-panel details[open] input[type=file]{margin:4px 0 13px}
+.storage-path,.storage-empty{padding:10px 14px;border-radius:5px;margin-top:10px;background:var(--pale);overflow-wrap:anywhere}
+.storage-path{font-family:Consolas,"Microsoft YaHei",monospace;user-select:all}
+.storage-empty{color:var(--soft);text-align:center;font-size:13px}
+.storage-edit{margin-top:13px}
+.sheet .storage-edit label:not(.tick){margin-bottom:5px}
+.storage-edit input{flex:1}
+.storage-edit .danger{margin-top:5px}
+.storage-edit .cmds{margin-top:12px}
+.storage-point{display:grid;grid-template-columns:max-content 1fr auto auto auto;gap:18px;align-items:center;padding:10px 0;border-top:1px solid var(--border)}
+.storage-point time{font-variant-numeric:tabular-nums}
+.storage-point .btn,.storage-point .danger{font-size:13px;padding:5px 10px}
+.storage-point .danger{gap:5px;border-radius:4px}
+.storage-point .danger:hover:not(:disabled){background:#fff0e9}
+@media(max-width:720px){.storage-point{gap:7px;grid-template-columns:1fr auto auto}.storage-point time{grid-column:span 2}.storage-point small{grid-row:2}}

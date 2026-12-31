@@ -1,0 +1,90 @@
+/* Keep the wordmark and the guide button on one line at the 226px rail minimum. */
+.rail .brand {
+  padding-inline:12px 16px;
+  gap:7px;
+  white-space:nowrap;
+}
+.brand .brand-help {
+  flex-shrink:0;
+  margin-left:auto;
+  padding:5px;
+  border:1px solid #bfd3c9;
+  border-radius:5px;
+  background:#f8fbf9;
+  color:var(--green);
+  font-size:12px;
+  line-height:1.5;
+}
+.brand .brand-help:hover,.brand .brand-help:focus-visible {
+  background:var(--mint);
+  border-color:#84af9f;
+}
+@media(min-width:1420px){
+  .rail .brand {gap:10px;padding-inline:15px 16px}
+  .brand .brand-help {padding-inline:7px;font-size:12.5px}
+}
+.pen-guide header {
+  display:flex;
+  align-items:center;
+  gap:13px;
+  padding:3px 0 21px;
+  border-bottom:1px solid var(--border);
+}
+.pen-guide header h3 {
+  display:flex;
+  align-items:baseline;
+  gap:10px;
+  font:700 24px/1.5 "Noto Serif SC","Microsoft YaHei",serif;
+  color:var(--text);
+}
+.pen-guide header small {
+  font:600 15px/1.4 Arial,sans-serif;
+  color:var(--green);
+}
+.pen-guide header p {margin:3px 0 0;font-size:15px;color:var(--green)}
+.pen-guide blockquote {
+  padding-left:22px;
+  margin:0 0 0 auto;
+  border-left:2px solid #b5d4c7;
+  font-family:"Noto Serif SC","Microsoft YaHei",serif;
+  color:#425d56;
+  line-height:2;
+}
+.pen-guide ol {
+  margin:20px 0;
+  padding:0;
+  list-style:none;
+  counter-reset:steps;
+}
+.pen-guide li {
+  display:grid;
+  grid-template-columns:24px 74px 1fr;
+  gap:7px;
+  line-height:1.8;
+}
+.pen-guide li+li {margin-top:14px}
+.pen-guide li::before {
+  counter-increment:steps;
+  content:counter(steps,decimal-leading-zero);
+  color:#537c70;
+  font:13px/25px Consolas,monospace;
+}
+.pen-guide li strong,.pen-guide h4 {color:var(--green)}
+.pen-guide li p {margin:0}
+.pen-guide section {
+  padding:13px 17px;
+  background:var(--pale);
+  border-radius:6px;
+  color:#3b5853;
+  font-size:13px;
+  line-height:1.8;
+}
+.pen-guide h4 {
+  display:flex;
+  align-items:center;
+  gap:6px;
+  font-size:14px;
+  margin:0 0 4px;
+}
+.pen-guide section p {margin:4px 0 0}
+.pen-guide footer {margin-top:14px;text-align:right;color:var(--soft);font-size:12px}
