@@ -6,6 +6,7 @@ import {Cats, kindText, Modal} from './common'
 import {highlight} from './ReaderText'
 import {api, message, pad} from './api'
 import {exportBook} from './downloads'
+import {directoryText} from './directory'
 import './about.css'
 
 type Side={
@@ -34,7 +35,7 @@ export function Sidebar({tree,page,book,cat,selectCat,open,panel,edit,query,setQ
   return ()=>{clearTimeout(t);ctrl.abort()}
  },[query,scope,tree])
  const expand=(id:string)=>toggle(v=>v.includes(id)?v.filter(item=>item!==id):[...v,id])
- const test=(c:NodeInfo)=><button className="more" aria-label={'管理'+c.name} onClick={()=>edit(c)}><Ellipsis size={16}/></button>
+ const test=(c:NodeInfo,label=c.name)=><button className="more" aria-label={'管理'+label} onClick={()=>edit(c)}><Ellipsis size={16}/></button>
  function group(parent:string,depth=0):React.ReactNode{
    return <>
      {tree.categories.filter(c=>c.parentId===parent).map(c=>{
@@ -58,11 +59,14 @@ export function Sidebar({tree,page,book,cat,selectCat,open,panel,edit,query,setQ
           </button>
           {test({name:b.name,id:b.id,kind:'book',parentId:b.categoryId})}
         </div>
-        {!fold&&b.pages.map((p,i)=><div className={'entry directory'+(p.id===page?.id?' here':'')} ref={p.id===page?.id?selected:undefined} key={p.id} style={{paddingLeft:Math.min(depth,3)*8}}>
-           <button className="entry-label" title={p.title} onClick={()=>open(p.id)} aria-current={p.id===page?.id?'page':undefined}>
-            <em>{pad(i+1)}</em><span>{p.nav}</span>{p.draft&&<small>草稿</small>}
-           </button>{test({name:p.title,id:p.id,kind:'page',parentId:b.id})}
-         </div>)}
+        {!fold&&b.pages.map((p,i)=>{
+          const {label,tooltip}=directoryText(p)
+          return <div className={'entry directory'+(p.id===page?.id?' here':'')} ref={p.id===page?.id?selected:undefined} key={p.id} style={{paddingLeft:Math.min(depth,3)*8}}>
+            <button className="entry-label" title={tooltip} onClick={()=>open(p.id)} aria-current={p.id===page?.id?'page':undefined}>
+              <em>{pad(i+1)}</em><span>{label}</span>{p.draft&&<small>草稿</small>}
+            </button>{test({name:p.title,id:p.id,kind:'page',parentId:b.id},tooltip)}
+          </div>
+        })}
          {!fold&&!b.pages.length&&<button className="link empty-folder" onClick={()=>edit({id:b.id,name:b.name,kind:'book',parentId:b.categoryId})}>空手记 · 追加手记</button>}
        </div>
      })}
